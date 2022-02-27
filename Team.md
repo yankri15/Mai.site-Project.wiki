@@ -1,6 +1,4 @@
-# The Team
-
-### Our team:
+## Our team:
 * Aviv Eldad
 * Navon Sahalo
 * Elchanan Sasson
