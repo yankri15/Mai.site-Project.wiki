@@ -8,3 +8,8 @@
 
 ***
 
+## Association's activities:
+
+# About the project
+
+
