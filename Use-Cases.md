@@ -3,15 +3,22 @@
 ![may project (1)](https://user-images.githubusercontent.com/79564995/158052945-b2c500a0-8083-4e0c-b440-569a2e24cd2e.png)
 
 Name: Post in forum.
+
 Brief description: The user posts ideas, questions etc. about a certain topic
-Actors: user, admin, DB 
+
+Actors: user, admin, DB
+ 
 Precondition: The user/admin should be logged in
+
 Basic flow: 
 1.	The user clicks on "forum", all the forum's topics are displayed. 
 2.	The user clicks on a topic, which opens a sub-forum.
 3.	A textbox opens, where the user should write the message body and title
 4.	When the user clicks on "post", his post joins the other posts in the forum.
+
+
 Exception Flows: An incorrect username and password are provided, the message has no title, the message body has less than 20 characters.
+
 Post Conditions: New post appears in the forum.
 
 
