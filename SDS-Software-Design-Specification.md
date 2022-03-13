@@ -1,6 +1,6 @@
 # Risk Management
 
-| **Req. ID** |                             **Requirement Description**                                | **Functional / Non-Functional** | **Epic**  |
+| **Risk description** |                             **Requirement Description**                                | **Functional / Non-Functional** | **Epic**  |
 |    :---:    |                                           ---                                          |             :---:               |    ---    |
 |     1       | The app will support both Android and iOS devices                                      | Functional                      |           |
 |     2       | The landing page will contain login option, enter as guest and contact the association | Functional                      |           |
