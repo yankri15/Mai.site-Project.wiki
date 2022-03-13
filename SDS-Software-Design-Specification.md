@@ -1,6 +1,6 @@
 # Risk Management
 
-| **Risk description** |                             **Owner**                                | **Possible Impact** | **Prob (%)**  |
+| **Risk description** |                             **Owner**                                | **Possible Impact** | **Prob (%)**  | sdfsdf |
 |    :---:    |                                           ---                                          |             :---:               |    ---    |
 |     1       | The app will support both Android and iOS devices                                      | Functional                      |           |
 |     2       | The landing page will contain login option, enter as guest and contact the association | Functional                      |           |
