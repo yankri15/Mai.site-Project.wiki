@@ -5,7 +5,7 @@
 
 # Use case templates
 
-### Name: Post in forum.
+### 1. Post in forum.
 
 Brief description: The user posts ideas, questions etc. about a certain topic
 
@@ -26,7 +26,7 @@ Post Conditions: New post appears in the forum.
 
 
 
-### Name: Manage User.
+### 2. Manage User.
 
 Brief description: The admin manages the user requests to join the app
 
@@ -44,7 +44,7 @@ Post Conditions: If the admin choose to approve a request, the user is added to 
 
 
  
-### Name: Create Project.
+### 3. Create Project.
 
 Brief Description: The user/admin can create a new project.
 
