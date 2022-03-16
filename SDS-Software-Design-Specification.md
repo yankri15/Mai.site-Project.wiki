@@ -1,3 +1,7 @@
+# Architecture Diagrams
+
+![Architecture Diagrams](https://user-images.githubusercontent.com/79564995/158575763-b270780d-8032-4736-898b-46d7476e35c0.png)
+
 # DataBase
 Working with Firebase (json file)
 ```json
