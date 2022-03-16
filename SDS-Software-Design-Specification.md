@@ -1,3 +1,63 @@
+# DataBase
+Working with Firebase (json file)
+```json
+"Collection"{
+   "users":{
+      "name",
+      "email",
+      "neighborhood",
+      "date of birth",
+      "image",
+      "interests",
+      "about myself",
+      "projects",
+      "admin (Y/N)"
+   },
+   "projects":{
+      "project id",
+      "creator",
+      "partners",
+      "name",
+      "subject",
+      "location",
+      "description",
+      "progress",
+      "last updated",
+      "images":{
+         "stage id",
+         "link"
+      }
+   },
+   "posts":{
+      "post id",
+      "project id",
+      "progress",
+      "likes",
+      "comment":{
+         "comment id",
+         "comment text",
+         "time"
+      }
+   },
+   "forum":{
+      "subject (id)":{
+         "thread":{
+            "comment":{
+               "user id",
+               "text",
+               "time"
+            }
+         }
+      }
+   }
+}
+```
+
+
+
+
+
+
 # Risk Management
 
 | **Risk description** | **Owner** | **Possible Impact** | **Prob (%)**|   Impact (L,M,H,VH) | Risk Code  | Mitigation Plan|
