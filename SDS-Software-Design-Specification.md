@@ -35,6 +35,7 @@ Working with Firebase (json file)
    "posts":{
       "post id",
       "project id",
+      "stage id",
       "progress",
       "likes",
       "comment":{
