@@ -7,50 +7,50 @@ Working with Firebase (json file)
 ```json
 "Collection"{
    "users":{
-      "name",
-      "email",
-      "neighborhood",
-      "date of birth",
-      "image",
-      "interests",
-      "about myself",
-      "projects",
-      "admin (Y/N)"
+      "name": String,
+      "email" : String,
+      "neighborhood" : String,
+      "date of birth": Date,
+      "image": Object,
+      "interests": String(List),
+      "about myself": String,
+      "projects": String(List),
+      "admin (Y/N)": Boolean
    },
    "projects":{
-      "project id",
-      "creator",
-      "partners",
-      "name",
-      "subject",
-      "location",
-      "description",
-      "progress",
-      "last updated",
+      "project id": String,
+      "creator": User,
+      "partners": User(List),
+      "name": String,
+      "subject": String,
+      "location": String,
+      "description": String,
+      "progress": Double,
+      "last updated": Date,
       "images":{
-         "stage id",
-         "link"
+         "stage id": String,
+         "link":: String(uri)
       }
    },
    "posts":{
-      "post id",
-      "project id",
-      "stage id",
-      "progress",
-      "likes",
+      "post id": String,
+      "project id": String,
+      "stage id": String,
+      "progress": Double,
+      "likes": int,
       "comment":{
-         "comment id",
-         "comment text",
-         "time"
+         "comment id": String,
+         "comment text": String,
+         "time":Time
       }
    },
    "forum":{
       "subject (id)":{
          "thread":{
             "comment":{
-               "user id",
-               "text",
-               "time"
+               "user id": String,
+               "text": String,
+               "time":Time
             }
          }
       }
