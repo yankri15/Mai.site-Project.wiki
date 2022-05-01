@@ -15,7 +15,8 @@ Working with Firebase (json file)
       "interests": String(List),
       "about myself": String,
       "projects": String(List),
-      "admin (Y/N)": Boolean
+      "admin (Y/N)": Boolean,
+"status: Integer"
    },
    "projects":{
       "project id": String,
