@@ -5,9 +5,7 @@
 |     3       |  User enters a loop while trying to navigate in the stack navigator | User is approved   | User navigate through the app and reaches a page he already visited |	None	 | User will be able to return to previous pages (there can be duplicated pages in the stack navigator) |  |		   |
 |     4  | Fill the stack navigator with a lot of pages   | None   | Pass through many differnt pages  |	None  | App shuld run properly |	 				   |			   |
 |     5       | The app works on different operation systems   | 	The app should be installed  | Open the app on Android and Iphone | None  | The app should work properly	  |					   |			   |
-|     6       | Check upload profile image functionality   | User must be logged in   | 1. Press ‘choose file’ button
-2. Double click on wanted file
-3. Press ‘Upload Image’ button |	Image size is too large  |	 Need to check   |					   |			   |
+|     6       | Check upload profile image functionality   | User must be logged in   | 1. Press ‘choose file’ button 2. Double click on wanted file 3. Press ‘Upload Image’ button |	Image size is too large  |	 Need to check   |					   |			   |
 |     7       | Admin "A" tries to delete a user while admin "B" tries to approve the same user  | User pendding for approval | Admin "A" delete the user and admin "B" approve the user  |	None   | Unknown result |					   |			   |
 |     8       | User tries to update a required field with an empty value  | The required field is already filled with a valid input | 1. Erase current input				2. Save changes  |	Empty string   | Error message will pop and the user will be enforced to enter a valid input |					   |			   |
 |     9       | User tries to perform a query while there is no network connection  | User is logged in  | 1. Log in to the app		2. Disconnect from the network			3. Try to perform a query	 | User will recieve the following message "Network error. Please try again later"   |					  |					   |			   |
