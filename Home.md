@@ -1,9 +1,9 @@
-# May Project
+# Mai Project
 
 ***
 
 ## About the association
-* May is a leadership and entrepreneurship center for youth in Jerusalem.
+* Mai is a leadership and entrepreneurship center for youth in Jerusalem.
 * The center offers advice and guidance for teenagers(14-18) with independent initiatives.
 
 ***
