@@ -66,10 +66,13 @@ Post Conditions: A new project saved to the DB.
  
 ### 4. Login
 Brief Description: The user/admin log in to the app.
+
 Actors: User, Admin, DB.
+
 Basic Flow: The user/admin
 1.	Go to landing page
 2.	Click on 'login'.
+
 Post Conditions: The user/admin should be logged in.
 
 
@@ -77,23 +80,31 @@ Post Conditions: The user/admin should be logged in.
  
 ### 5. Manage Projects.
 Brief description: The admin manages the projects in the app
+
 Actors: Admin, , User, DB.
+
 Precondition: A user post a project
+
 Basic flow:
 1.	The admin clicks on 'manage project'.
 2.	A pop up is shown with options
 3.	The admin then can manage the project (delete, update, promote)
+
 Post Conditions: Depend on the Admin's action
 
 
  
 ### 6. View Feed.
 Brief description: The user/admin view the feed screen
+
 Actors: Admin, , User, DB.
+
 Precondition: The user/admin should be logged in
+
 Basic flow:
 1.	The user/admin clicks on 'Feed'.
 2.	The app navigates the user to the feed screen
+
 Post Conditions: The user/admin view the feed screen
 
 
