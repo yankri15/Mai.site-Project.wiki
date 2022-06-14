@@ -101,11 +101,15 @@ Post Conditions: The user/admin view the feed screen
  
 ### 7. View Map.
 Brief description: The user/admin view the map screen
+
 Actors: Admin, User, DB.
+
 Precondition: The user/admin should be logged in
+
 Basic flow:
 1.	The user/admin clicks on 'Map'.
 2.	The app navigates the user to the map screen
+
 Post Conditions: The user/admin view the map screen
 
 
@@ -113,9 +117,13 @@ Post Conditions: The user/admin view the map screen
  
 ### 8. View Projects.
 Brief description: The guest views the projects  screen
+
 Actors: Guest, DB.
+
 Precondition: None
+
 Basic flow:
 1.	The Guest  clicks on 'Projects'.
 2.	The app navigates the user to the projects screen
+
 Post Conditions: The guest  views the projects  screen
