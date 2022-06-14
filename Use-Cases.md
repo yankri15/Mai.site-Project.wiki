@@ -139,3 +139,38 @@ Basic flow:
 2.	The app navigates the user to the projects screen
 
 Post Conditions: The guest  views the projects  screen
+
+
+
+ 
+### 9. Manage Profile.
+Brief description: The user  manages his profile page
+
+Actors: User, DB.
+
+Precondition: The user should be logged in
+
+Basic flow:
+1.	The user clicks on 'Profile'
+2.	In the profile screen, the user clicks on 'edit'
+3.	The user fills the fields that needed to update
+4.	The user clicks in 'submit'
+
+Post Conditions: The updated details are shown in the user's profile, and updated in the DB
+
+
+
+ 
+### 10. Contact Us.
+Brief description: Contact to the Admin
+
+Actors: User, Guest, Admin.
+
+Precondition: for User - The user should be logged in
+
+Basic flow:
+1.	The user/guest clicks on 'Contact us'
+2.	The user/guest write title and message
+3.	The user/guest clicks in 'submit'
+
+Post Conditions: The Admin get a new message to his email
