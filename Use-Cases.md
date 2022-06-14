@@ -174,3 +174,40 @@ Basic flow:
 3.	The user/guest clicks in 'submit'
 
 Post Conditions: The Admin get a new message to his email
+
+
+
+ 
+### 11. Pull Statistical Reports.
+Brief description: Get statistical reports on the app
+
+Actors: Guest, Admin, DB.
+
+Precondition: None
+
+Basic flow:
+1.	The Admin /guest clicks on 'Statistics'
+2.	The system pull data from the DB
+3.	The data is shown in various  chart and numbers
+
+Post Conditions: The Admin/Guest can see charts of data
+
+
+
+ 
+### 12. Register
+Brief Description: Guest register to the app.
+
+Actors: Guest, Admin, DB.
+
+Basic Flow: 
+1.	Guest clicks on 'register'
+2.	Guest is navigated to first registration
+3.	Guest fill email and password
+4.	Guest click 'continue'
+5.	Guest fill details for the app
+6.	Guest click 'sign me'
+7.	Guest navigated to waiting screen
+8.	Guest appear on admin approval screen 
+
+Post Conditions: The guest wait to be approved by Admin. In the meantime, the guest can see the guest screens
