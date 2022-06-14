@@ -61,6 +61,9 @@ Exception Flows: The title, subject, location, or description aren’t filled.
 
 Post Conditions: A new project saved to the DB.
 
+
+
+ 
 ### 4. Login
 Brief Description: The user/admin log in to the app.
 Actors: User, Admin, DB.
@@ -70,6 +73,8 @@ Basic Flow: The user/admin
 Post Conditions: The user/admin should be logged in.
 
 
+
+ 
 ### 5. Manage Projects.
 Brief description: The admin manages the projects in the app
 Actors: Admin, , User, DB.
@@ -80,6 +85,8 @@ Basic flow:
 3.	The admin then can manage the project (delete, update, promote)
 Post Conditions: Depend on the Admin's action
 
+
+ 
 ### 6. View Feed.
 Brief description: The user/admin view the feed screen
 Actors: Admin, , User, DB.
