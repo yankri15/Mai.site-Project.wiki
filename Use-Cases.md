@@ -90,7 +90,8 @@ Basic flow:
 2.	A pop up is shown with options
 3.	The admin then can manage the project (delete, update, promote)
 
-Post Conditions: Depend on the Admin's action
+Post Conditions: Depend on the Admin's action. if the Admin deleted the project it will be removed from feed and
+DB. If he  the Admin promot the project it will be shown first on the feed screen
 
 
  
