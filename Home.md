@@ -20,3 +20,4 @@ The association asked for an application that will be mainly dedicated to young 
 
 Guests will be able to see existing projects and the association statistics. 
 
+Link to the latest release: https://github.com/yankri15/Mai.site-Project/releases/tag/v1.0.0, APK file is included
